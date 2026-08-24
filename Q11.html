@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <link rel="stylesheet" href="Q11.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍽️ Delicious Bites</h1>
+        <p>Fresh food, great taste</p>
+    </header>
+
+    <h2 class="menu-title">Our Menu</h2>
+
+    <div class="menu">
+
+        <div class="menu-card">
+            <div class="food">🍕</div>
+            <h2>Margherita Pizza</h2>
+            <p>Fresh tomato, mozzarella and basil.</p>
+            <h3>₹250</h3>
+            <button onclick="orderFood('Margherita Pizza')">Order Now</button>
+        </div>
+
+        <div class="menu-card">
+            <div class="food">🍔</div>
+            <h2>Cheese Burger</h2>
+            <p>Juicy burger with cheese and fresh vegetables.</p>
+            <h3>₹180</h3>
+            <button onclick="orderFood('Cheese Burger')">Order Now</button>
+        </div>
+
+        <div class="menu-card">
+            <div class="food">🍝</div>
+            <h2>Italian Pasta</h2>
+            <p>Creamy pasta prepared with special herbs.</p>
+            <h3>₹220</h3>
+            <button onclick="orderFood('Italian Pasta')">Order Now</button>
+        </div>
+
+        <div class="menu-card">
+            <div class="food">🥗</div>
+            <h2>Fresh Salad</h2>
+            <p>Healthy vegetables with a delicious dressing.</p>
+            <h3>₹150</h3>
+            <button onclick="orderFood('Fresh Salad')">Order Now</button>
+        </div>
+
+        <div class="menu-card">
+            <div class="food">🍜</div>
+            <h2>Veg Noodles</h2>
+            <p>Stir-fried noodles with fresh vegetables.</p>
+            <h3>₹190</h3>
+            <button onclick="orderFood('Veg Noodles')">Order Now</button>
+        </div>
+
+        <div class="menu-card">
+            <div class="food">🍰</div>
+            <h2>Chocolate Cake</h2>
+            <p>Soft chocolate cake with creamy frosting.</p>
+            <h3>₹120</h3>
+            <button onclick="orderFood('Chocolate Cake')">Order Now</button>
+        </div>
+
+    </div>
+
+    <script>
+        function orderFood(food) {
+            alert(food + " has been added to your order!");
+        }
+    </script>
+
+</body>
+</html>

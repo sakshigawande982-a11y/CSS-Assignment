@@ -1,0 +1,150 @@
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 50px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        120deg,
+        #2563eb,
+        #9333ea,
+        #06b6d4,
+        #ec4899,
+        #2563eb
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 8s ease infinite;
+}
+
+.table-container {
+    max-width: 950px;
+    margin: auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: 0.4s;
+}
+
+.table-container:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.table-container h1 {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.4s;
+    background: linear-gradient(
+        120deg,
+        #2563eb,
+        #9333ea,
+        #06b6d4,
+        #ec4899,
+        #2563eb
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 8s ease infinite;
+}
+
+table:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+th {
+    padding: 18px;
+    color: white;
+    font-size: 17px;
+    background: linear-gradient(
+        120deg,
+        #1e3a8a,
+        #7e22ce,
+        #0891b2,
+        #be185d,
+        #1e3a8a
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 5s ease infinite;
+}
+
+td {
+    padding: 18px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: #1e293b;
+    transition: 0.3s;
+}
+
+td::before {
+    content: "👤 ";
+}
+
+tbody tr:nth-child(odd) {
+    background-color: rgba(219, 234, 254, 0.9);
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgba(241, 245, 249, 0.9);
+}
+
+td:hover {
+    background: linear-gradient(
+        120deg,
+        #facc15,
+        #fb7185,
+        #c084fc,
+        #38bdf8,
+        #facc15
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 3s ease infinite;
+    transform: scale(1.08) translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    font-weight: bold;
+}
+
+tbody tr {
+    transition: 0.3s;
+}
+
+tbody tr:hover {
+    transform: scale(1.01);
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 20px;
+    }
+
+    .table-container {
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 600px;
+    }
+}

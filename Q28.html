@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Registration</title>
+    <link rel="stylesheet" href="Q28.css">
+</head>
+<body>
+
+    <div class="registration">
+
+        <h1>Create Account</h1>
+        <p>Register to join our community</p>
+
+        <form onsubmit="registerUser(event)">
+
+            <div class="field">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="field">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="field">
+                <label>Password</label>
+                <input type="password" placeholder="Enter password" required>
+            </div>
+
+            <div class="field">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter phone number" required>
+            </div>
+
+            <div class="field">
+                <label>Course</label>
+                <select required>
+                    <option value="">Select Course</option>
+                    <option>B.Com</option>
+                    <option>BBA</option>
+                    <option>BCA</option>
+                </select>
+            </div>
+
+            <button type="submit">Create Account</button>
+
+        </form>
+
+    </div>
+
+    <script>
+        function registerUser(event) {
+            event.preventDefault();
+            alert("Registration successful!");
+        }
+    </script>
+
+</body>
+</html>

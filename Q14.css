@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.travel {
+    min-height: 100vh;
+    background-image: url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.travel-content {
+    width: 500px;
+    padding: 35px;
+    color: white;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+}
+
+.travel-content h1 {
+    font-size: 50px;
+    margin: 0 0 15px;
+}
+
+.travel-content p {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.travel-content button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #16a34a;
+    color: white;
+    cursor: pointer;
+}
+
+@media (orientation: portrait) {
+    .travel {
+        background-image: url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=120");
+        align-items: flex-end;
+    }
+
+    .travel-content {
+        width: 75%;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    .travel-content h1 {
+        font-size: 35px;
+    }
+}
+
+@media (orientation: landscape) {
+    .travel {
+        justify-content: flex-start;
+        padding-left: 8%;
+        box-sizing: border-box;
+    }
+
+    .travel-content {
+        text-align: left;
+    }
+}

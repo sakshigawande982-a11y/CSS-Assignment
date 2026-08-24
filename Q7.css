@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background-color: #1e293b;
+    color: white;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+.links {
+    display: flex;
+    gap: 25px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+}
+
+.links a:hover {
+    color: #93c5fd;
+}
+
+body > h1 {
+    text-align: center;
+    margin: 40px 0 25px;
+    color: #1e293b;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px 40px 50px;
+}
+
+.card {
+    width: 220px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.icon {
+    font-size: 50px;
+}
+
+.card h2 {
+    color: #1e3a8a;
+}
+
+.card p {
+    line-height: 1.5;
+}
+
+.card button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 7px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #1d4ed8;
+}
+
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cards {
+        flex-direction: row;
+    }
+
+    .card {
+        width: 40%;
+    }
+}

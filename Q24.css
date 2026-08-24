@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #172033;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: #111827;
+    color: white;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    height: 65vh;
+    position: relative;
+    background-image: url("https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    width: 500px;
+    padding: 30px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+button {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.about {
+    padding: 70px 10%;
+    text-align: center;
+    background-color: #dbeafe;
+}
+
+.about h2,
+.services > h2 {
+    font-size: 38px;
+    text-transform: uppercase;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.services {
+    padding: 60px 7%;
+    text-align: center;
+    background-color: #f8fafc;
+}
+
+.service-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.service {
+    flex: 1;
+    padding: 35px;
+    background-color: white;
+    border: 2px solid #cbd5e1;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.icon {
+    font-size: 50px;
+}
+
+.service h3 {
+    font-size: 25px;
+    color: #1e3a8a;
+}
+
+.service p {
+    line-height: 1.6;
+}
+
+@media (max-width: 800px) {
+    .service-container {
+        flex-direction: column;
+    }
+
+    .hero-content {
+        width: 70%;
+    }
+}
+
+@media (max-width: 500px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero {
+        height: 70vh;
+    }
+
+    .hero-content {
+        left: 5%;
+        width: 75%;
+        padding: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .about h2,
+    .services > h2 {
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f1f5f9;
+}
+
+h1 {
+    color: #1e293b;
+    margin-bottom: 35px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+.gallery img {
+    width: 23%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 900px) {
+    .gallery img {
+        width: 30%;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery img {
+        width: 45%;
+        height: 180px;
+    }
+}
+
+@media (max-width: 400px) {
+    .gallery img {
+        width: 90%;
+    }
+}

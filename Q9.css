@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background-color: #0f172a;
+    color: white;
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.navbar a:hover {
+    color: #facc15;
+}
+
+section {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+section h1 {
+    font-size: 48px;
+}
+
+section p {
+    max-width: 700px;
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+#home {
+    background-color: #dbeafe;
+    color: #1e3a8a;
+}
+
+#about {
+    background-color: #dcfce7;
+    color: #14532d;
+}
+
+#courses {
+    background-color: #fef3c7;
+    color: #78350f;
+}
+
+#events {
+    background-color: #fce7f3;
+    color: #831843;
+}
+
+#contact {
+    background-color: #ede9fe;
+    color: #4c1d95;
+}
+
+#contact button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #7c3aed;
+    color: white;
+    cursor: pointer;
+}

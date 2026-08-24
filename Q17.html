@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily News</title>
+    <link rel="stylesheet" href="Q17.css">
+</head>
+<body>
+
+    <header>
+        <h1>Daily News</h1>
+        <p>Your trusted source for latest updates</p>
+    </header>
+
+    <main>
+        <article class="main-news">
+            <span class="breaking">BREAKING</span>
+            <h2>Smart City Services Get a Digital Upgrade</h2>
+            <p>
+                New digital services are making public facilities
+                faster, simpler and more accessible for citizens.
+            </p>
+            <button onclick="readNews('Smart City Services')">Read More</button>
+        </article>
+
+        <div class="news-cards">
+            <article class="news-card card1">
+                <h2>Education Updates</h2>
+                <p>New opportunities are available for students.</p>
+                <button onclick="readNews('Education Updates')">Read</button>
+            </article>
+
+            <article class="news-card card2">
+                <h2>Technology Trends</h2>
+                <p>Modern technology is transforming everyday life.</p>
+                <button onclick="readNews('Technology Trends')">Read</button>
+            </article>
+
+            <article class="news-card card3">
+                <h2>Sports Highlights</h2>
+                <p>Catch up with the latest sports developments.</p>
+                <button onclick="readNews('Sports Highlights')">Read</button>
+            </article>
+        </div>
+    </main>
+
+    <script>
+        function readNews(title) {
+            alert("You selected: " + title);
+        }
+    </script>
+
+</body>
+</html>

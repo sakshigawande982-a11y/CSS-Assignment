@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.destination {
+    height: 100vh;
+    background-image: url("https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.content {
+    position: absolute;
+    top: 35%;
+    left: 10%;
+    width: 450px;
+    padding: 30px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.65);
+    border-radius: 15px;
+}
+
+.content h1 {
+    font-size: 50px;
+    margin: 0 0 15px;
+}
+
+.content p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.content button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f59e0b;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.content button:hover {
+    background-color: #d97706;
+}

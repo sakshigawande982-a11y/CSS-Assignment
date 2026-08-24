@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Showcase</title>
+    <link rel="stylesheet" href="Q6.css">
+</head>
+<body>
+
+    <h1>Product Showcase</h1>
+
+    <div class="products">
+
+        <div class="product product1">
+            <div class="icon">💻</div>
+            <h2>Laptop</h2>
+            <p>₹55,000</p>
+            <button onclick="buyProduct('Laptop')">Buy Now</button>
+        </div>
+
+        <div class="product product2">
+            <div class="icon">📱</div>
+            <h2>Smartphone</h2>
+            <p>₹25,000</p>
+            <button onclick="buyProduct('Smartphone')">Buy Now</button>
+        </div>
+
+        <div class="product product3">
+            <div class="icon">🎧</div>
+            <h2>Headphones</h2>
+            <p>₹2,500</p>
+            <button onclick="buyProduct('Headphones')">Buy Now</button>
+        </div>
+
+        <div class="product product4">
+            <div class="icon">⌚</div>
+            <h2>Smart Watch</h2>
+            <p>₹4,500</p>
+            <button onclick="buyProduct('Smart Watch')">Buy Now</button>
+        </div>
+
+        <div class="product product5">
+            <div class="icon">📷</div>
+            <h2>Camera</h2>
+            <p>₹42,000</p>
+            <button onclick="buyProduct('Camera')">Buy Now</button>
+        </div>
+
+        <div class="product product6">
+            <div class="icon">📱</div>
+            <h2>Tablet</h2>
+            <p>₹20,000</p>
+            <button onclick="buyProduct('Tablet')">Buy Now</button>
+        </div>
+
+    </div>
+
+    <script>
+        function buyProduct(product) {
+            alert(product + " added to your shopping list!");
+        }
+    </script>
+
+</body>
+</html>

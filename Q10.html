@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position Properties</title>
+    <link rel="stylesheet" href="Q10.css">
+</head>
+<body>
+
+    <header class="static-header">
+        <h1>Smart College Portal</h1>
+        <p>Student Information System</p>
+    </header>
+
+    <div class="relative-section">
+        <h2>Student Services</h2>
+
+        <div class="absolute-notice">
+            📢 New Notice
+        </div>
+
+        <p>Access admissions, courses, events and student services from one place.</p>
+    </div>
+
+    <nav class="sticky-nav">
+        <a href="#services">Services</a>
+        <a href="#information">Information</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="services">
+        <h2>College Services</h2>
+        <div class="service-container">
+            <div>🎓 Admissions</div>
+            <div>📚 Library</div>
+            <div>📝 Examination</div>
+        </div>
+    </section>
+
+    <section id="information">
+        <h2>Important Information</h2>
+        <p>Students can check notices, examination schedules and college events here.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: college@example.com</p>
+    </section>
+
+    <button class="fixed-help" onclick="help()">?</button>
+
+    <script>
+        function help() {
+            alert("How can we help you?");
+        }
+    </script>
+
+</body>
+</html>

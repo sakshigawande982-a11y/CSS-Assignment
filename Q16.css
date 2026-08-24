@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: #1e3a8a;
+    color: white;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.profile {
+    padding: 40px 7%;
+    background-color: #dbeafe;
+}
+
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 50%;
+    font-size: 40px;
+}
+
+.profile h1 {
+    margin: 0;
+    color: #1e3a8a;
+}
+
+.profile p {
+    margin-bottom: 0;
+    font-size: 18px;
+}
+
+.dashboard {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+.card {
+    flex: 1;
+    min-width: 190px;
+    padding: 30px;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card span {
+    font-size: 45px;
+}
+
+.card h2 {
+    color: #1e3a8a;
+}
+
+.card h3 {
+    font-size: 30px;
+    color: #2563eb;
+}
+
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .profile-info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .card {
+        width: auto;
+    }
+}

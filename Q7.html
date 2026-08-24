@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Services</title>
+    <link rel="stylesheet" href="Q7.css">
+</head>
+<body>
+
+    <nav>
+        <h2>College Portal</h2>
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">Courses</a>
+            <a href="#">Events</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <h1>College Services</h1>
+
+    <div class="cards">
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h2>Admissions</h2>
+            <p>Explore admission information and apply for courses.</p>
+            <button onclick="showMessage('Admissions')">Learn More</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">📚</div>
+            <h2>Library</h2>
+            <p>Access books, study materials and digital resources.</p>
+            <button onclick="showMessage('Library')">Learn More</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏆</div>
+            <h2>Events</h2>
+            <p>Check upcoming college events and activities.</p>
+            <button onclick="showMessage('Events')">Learn More</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">📝</div>
+            <h2>Results</h2>
+            <p>View examination results and academic performance.</p>
+            <button onclick="showMessage('Results')">Learn More</button>
+        </div>
+    </div>
+
+    <script>
+        function showMessage(section) {
+            alert("You selected " + section);
+        }
+    </script>
+
+</body>
+</html>

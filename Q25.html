@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive World</title>
+    <link rel="stylesheet" href="Q25.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Responsive World</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div>
+            <h1>Explore The World</h1>
+            <p>A website that adapts to your screen and system theme.</p>
+            <button onclick="explore()">Explore Now</button>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <h2>Our Features</h2>
+
+        <div class="feature-container">
+            <div class="feature">
+                <h3>🌍 Responsive</h3>
+                <p>Works across different screen sizes.</p>
+            </div>
+
+            <div class="feature">
+                <h3>📱 Mobile Friendly</h3>
+                <p>Adapts to portrait and landscape screens.</p>
+            </div>
+
+            <div class="feature">
+                <h3>🌙 Theme Aware</h3>
+                <p>Automatically supports light and dark themes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Ready to Explore?</h2>
+        <button onclick="contact()">Contact Us</button>
+    </section>
+
+    <script>
+        function explore() {
+            alert("Let's explore the world!");
+        }
+
+        function contact() {
+            alert("Thank you for contacting us!");
+        }
+    </script>
+
+</body>
+</html>

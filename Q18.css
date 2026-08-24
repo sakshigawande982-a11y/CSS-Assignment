@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+header {
+    padding: 80px 30px;
+    text-align: center;
+    background-color: #1e293b;
+    color: white;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 3px 3px 5px black;
+}
+
+header p {
+    font-size: 22px;
+    font-style: italic;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.skills,
+.projects {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.skills h2,
+.projects h2 {
+    font-size: 35px;
+    text-decoration: underline;
+}
+
+.skill-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-list span {
+    padding: 12px 25px;
+    background-color: #dbeafe;
+    color: #1e3a8a;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.project-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.project {
+    flex: 1;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+.project h3 {
+    font-size: 24px;
+    color: #2563eb;
+}
+
+.project p {
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+@media (max-width: 700px) {
+    .project-container {
+        flex-direction: column;
+    }
+
+    header h1 {
+        font-size: 38px;
+    }
+}
